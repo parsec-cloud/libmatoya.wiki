@@ -1,2 +1,3 @@
 [config]
 wiki_repo = "parsec-cloud/parsec"
+wiki_page_name = "u_pr_config.toml"
